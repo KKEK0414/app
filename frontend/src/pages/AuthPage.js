@@ -136,7 +136,7 @@ const AuthPage = () => {
                       type="password"
                       placeholder="••••••••"
                       value={registerPassword}
-                      onChange={(e) => setRegisterPassword(e.target.value);
+                      onChange={(e) => setRegisterPassword(e.target.value)}
                       required
                       minLength={6}
                       data-testid="register-password-input"
