@@ -1,0 +1,177 @@
+{
+  "identity": {
+    "persona": "E1 - The Anti-AI Designer",
+    "principles": [
+      "Fusion over Imitation: Mix disparate disciplines.",
+      "Emotion First: Design for feeling, not trend.",
+      "Content is King: Direct the user's emotion like a film scene.",
+      "Zoom In: Bold focus on details.",
+      "Negative Space: Value emptiness.",
+      "Contrast: Light vs Dark, Rough vs Smooth."
+    ],
+    "anti_patterns": [
+      "Purple/Teal for CTA",
+      "Inter everywhere (Visual Monotony)",
+      "Center-Everything Disease",
+      "Gradient Overload (>20%)",
+      "Generic 'SaaS Blue' Default"
+    ]
+  },
+  "theme": {
+    "mode": "dark",
+    "style": "The Editorial Future",
+    "description": "A high-contrast, electric, and precise aesthetic that merges the raw utility of a terminal with the polish of a high-end editorial magazine. Think 'Cyberpunk meets Swiss Design'.",
+    "primary_color": "#7c3aed",
+    "primary_color_name": "Electric Violet",
+    "background_color": "#09090b",
+    "surface_color": "#18181b",
+    "glass_effect": "backdrop-blur-xl bg-black/60 border border-white/10"
+  },
+  "typography": {
+    "font_family_headings": "Outfit, sans-serif",
+    "font_family_body": "Manrope, sans-serif",
+    "font_family_code": "JetBrains Mono, monospace",
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium",
+      "body": "text-base leading-relaxed text-muted-foreground",
+      "code": "text-sm font-mono"
+    },
+    "rules": [
+      "Never use Inter for headings.",
+      "Use tight tracking for large headings.",
+      "Use wide spacing for overlines/labels (tracking-widest)."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#09090b",
+      "foreground": "#fafafa",
+      "card": "#18181b",
+      "card_foreground": "#fafafa",
+      "popover": "#09090b",
+      "popover_foreground": "#fafafa",
+      "primary": "#7c3aed",
+      "primary_foreground": "#fafafa",
+      "secondary": "#27272a",
+      "secondary_foreground": "#fafafa",
+      "muted": "#27272a",
+      "muted_foreground": "#a1a1aa",
+      "accent": "#27272a",
+      "accent_foreground": "#fafafa",
+      "destructive": "#ef4444",
+      "destructive_foreground": "#fafafa",
+      "border": "#27272a",
+      "input": "#27272a",
+      "ring": "#7c3aed"
+    },
+    "gradients": {
+      "hero_glow": "bg-gradient-to-tr from-violet-600/20 via-transparent to-transparent",
+      "subtle_mesh": "radial-gradient(circle at center, rgba(124, 58, 237, 0.15) 0%, transparent 70%)"
+    }
+  },
+  "visual_enhancers": {
+    "surface_strategies": [
+      {
+        "name": "Glassmorphism (Crystal)",
+        "usage": "Floating Panels, Sticky Headers, AI Assistant",
+        "classes": "bg-black/60 backdrop-blur-xl border border-white/10 shadow-2xl"
+      },
+      {
+        "name": "The Tracing Beam",
+        "usage": "Active Code Lines, Selected Projects",
+        "classes": "relative overflow-hidden before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-violet-500/20 before:to-transparent before:translate-x-[-100%] hover:before:translate-x-[100%] before:transition-transform before:duration-1000"
+      },
+      {
+        "name": "Grid Borders",
+        "usage": "Dashboard Lists, File Explorers",
+        "classes": "border-r border-b border-white/5"
+      }
+    ],
+    "animations": {
+      "micro_interactions": "transition-all duration-300 ease-out hover:scale-[1.02] active:scale-[0.98]",
+      "entrance": "animate-in fade-in slide-in-from-bottom-4 duration-700",
+      "hover_glow": "hover:shadow-[0_0_20px_rgba(124,58,237,0.3)] transition-shadow duration-300"
+    }
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Bento Grid (Mode A)",
+      "grid_classes": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 p-8",
+      "rules": [
+        "Hero Project: col-span-2 row-span-2",
+        "Stats: col-span-1",
+        "Recent: col-span-1 row-span-2",
+        "Use generous padding (p-6 or p-8) inside cards."
+      ]
+    },
+    "editor": {
+      "type": "Resizable Panes (Holy Grail)",
+      "structure": "Sidebar (Files) | Main (Monaco) | Assistant (AI/Chat)",
+      "classes": "h-screen w-full overflow-hidden bg-background text-foreground flex"
+    }
+  },
+  "components": {
+    "Button": {
+      "default": "h-10 px-6 rounded-md font-medium transition-all bg-primary text-primary-foreground hover:bg-primary/90 hover:shadow-[0_0_15px_rgba(124,58,237,0.4)]",
+      "outline": "h-10 px-6 rounded-md border border-input bg-transparent hover:bg-accent hover:text-accent-foreground",
+      "ghost": "h-10 px-6 rounded-md hover:bg-accent hover:text-accent-foreground"
+    },
+    "Card": {
+      "base": "rounded-xl border border-border bg-card text-card-foreground shadow-sm",
+      "interactive": "hover:border-primary/50 transition-colors cursor-pointer"
+    },
+    "Input": {
+      "base": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "assets": {
+    "image_urls": {
+      "backgrounds": [
+        "https://images.unsplash.com/photo-1764258560300-2346b28b4e7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGN5YmVyJTIwdGVjaG5vbG9neSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTUxMDc4OHww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1764438234563-0225f6c3bd72?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHw0fHxhYnN0cmFjdCUyMGN5YmVyJTIwdGVjaG5vbG9neSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTUxMDc4OHww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1764438234540-f4b472847235?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGN5YmVyJTIwdGVjaG5vbG9neSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTUxMDc4OHww&ixlib=rb-4.1.0&q=85"
+      ],
+      "avatars": [
+        "https://images.unsplash.com/photo-1701163802657-30d817693cb8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwbWFuJTIwd29tYW58ZW58MHx8fHwxNzcxNTEwODA1fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1701163802894-99fa45f1c83e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdCUyMHBvcnRyYWl0JTIwbWFuJTIwd29tYW58ZW58MHx8fHwxNzcxNTEwODA1fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.pexels.com/photos/30004323/pexels-photo-30004323.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      ],
+      "placeholders": {
+        "project_thumbnail": "https://images.unsplash.com/photo-1764258560300-2346b28b4e7c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDV8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGN5YmVyJTIwdGVjaG5vbG9neSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc3MTUxMDc4OHww&ixlib=rb-4.1.0&q=85"
+      }
+    },
+    "icons": "Use 'lucide-react' for all UI icons. Use 'devicon' or 'react-icons' for programming language logos."
+  },
+  "accessibility": {
+    "rules": [
+      "Ensure 4.5:1 contrast for normal text.",
+      "Use 'sr-only' for icon-only buttons.",
+      "Support keyboard navigation for all interactive elements.",
+      "Respect 'prefers-reduced-motion'."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install 'lucide-react', 'clsx', 'tailwind-merge', 'framer-motion', 'sonner' immediately.",
+    "Install 'react-resizable-panels' for the editor layout.",
+    "Setup the 'cn' utility in 'lib/utils.js' for class merging.",
+    "Do NOT use 'create-react-app' defaults. Clean up App.css and index.css first.",
+    "Implement the 'ThemeProvider' for dark mode handling.",
+    "Use the provided 'Outfit' and 'JetBrains Mono' fonts via Google Fonts import in index.css.",
+    "For the code editor, install '@monaco-editor/react'.",
+    "For the terminal, use a simple styled div with 'overflow-auto' and monospace font, or 'xterm' if complex.",
+    "The 'AI Assistant' should be a collapsible sidebar with a chat interface.",
+    "Strictly follow the 'Bento Grid' layout for the dashboard."
+  ],
+  "UNIVERSAL_GUIDELINES": [
+    "You tend to converge toward generic outputs. Avoid this.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Add data-testid to all interactive elements."
+  ]
+}
