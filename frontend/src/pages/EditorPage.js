@@ -272,11 +272,11 @@ const EditorPage = () => {
                   }}
                 />
               </div>
-            </ResizablePanel>
+            </Panel>
 
-            <ResizableHandle />
+            <PanelResizeHandle />
 
-            <ResizablePanel defaultSize={35} minSize={20}>
+            <Panel defaultSize={35} minSize={20}>
               <div className="h-full flex border-r border-white/10">
                 <div className="flex-1 flex flex-col border-r border-white/10">
                   <div className="px-4 py-2 border-b border-white/10 flex items-center gap-2">
