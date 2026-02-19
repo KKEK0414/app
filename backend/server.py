@@ -248,7 +248,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-socket_app = socketio.ASGIApp(sio, app)
+app_to_run = socketio.ASGIApp(sio, app)
 
 @app.on_event("shutdown")
 async def shutdown_db_client():
