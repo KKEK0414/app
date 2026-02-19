@@ -312,14 +312,14 @@ const EditorPage = () => {
                   </div>
                 </div>
               </div>
-            </ResizablePanel>
-          </ResizablePanelGroup>
-        </ResizablePanel>
+            </Panel>
+          </PanelGroup>
+        </Panel>
 
         {showAiPanel && (
           <>
-            <ResizableHandle />
-            <ResizablePanel defaultSize={30} minSize={20} maxSize={50}>
+            <PanelResizeHandle />
+            <Panel defaultSize={30} minSize={20} maxSize={50}>
               <div className="h-full flex flex-col bg-card/50" data-testid="ai-assistant-panel">
                 <div className="px-4 py-3 border-b border-white/10 flex items-center justify-between">
                   <div className="flex items-center gap-2">
