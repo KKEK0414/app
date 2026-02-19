@@ -248,10 +248,10 @@ const EditorPage = () => {
         </div>
       </nav>
 
-      <ResizablePanelGroup direction="horizontal" className="flex-1">
-        <ResizablePanel defaultSize={showAiPanel ? 70 : 100} minSize={30}>
-          <ResizablePanelGroup direction="vertical">
-            <ResizablePanel defaultSize={65} minSize={30}>
+      <PanelGroup direction="horizontal" className="flex-1">
+        <Panel defaultSize={showAiPanel ? 70 : 100} minSize={30}>
+          <PanelGroup direction="vertical">
+            <Panel defaultSize={65} minSize={30}>
               <div className="h-full border-r border-white/10">
                 <Editor
                   height="100%"
