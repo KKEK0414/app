@@ -381,10 +381,10 @@ const EditorPage = () => {
                   </div>
                 </div>
               </div>
-            </ResizablePanel>
+            </Panel>
           </>
         )}
-      </ResizablePanelGroup>
+      </PanelGroup>
 
       {!showAiPanel && (
         <Button
