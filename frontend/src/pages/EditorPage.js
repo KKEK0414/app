@@ -7,7 +7,7 @@ import Editor from '@monaco-editor/react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../components/ui/select';
-import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from 'react-resizable-panels';
+import { PanelGroup, Panel, PanelResizeHandle } from 'react-resizable-panels';
 import { ArrowLeft, Play, Save, Users, Sparkles, Terminal, FileInput, X } from 'lucide-react';
 import { Input } from '../components/ui/input';
 import { Label } from '../components/ui/label';
